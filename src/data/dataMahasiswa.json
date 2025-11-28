@@ -1,0 +1,26 @@
+{
+  "nama": "Romario Permana Putra",
+  "nim": "L200230260",
+  "foto": "/profile.jpg",
+  "deskripsi": "Mahasiswa UMS dengan minat pada pengembangan web fullstack.",
+  "skills": [
+    "ReactJS",
+    "Django REST Framework",
+    "Python",
+    "CSS"
+  ],
+  "experiences": [
+    {
+      "posisi": "Frontend Developer Intern",
+      "instansi": "Informatika UMS",
+      "tahun": "2025",
+      "deskripsi": "Mengerjakan fitur UI menggunakan React."
+    },
+    {
+      "posisi": "Asisten Praktikum",
+      "instansi": "Informatika UMS",
+      "tahun": "2025",
+      "deskripsi": "Membantu sebagai assisten praktikum pemrograman web."
+    }
+  ]
+}

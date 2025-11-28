@@ -1,0 +1,41 @@
+:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --accent:#0ea5a4;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+}
+.app-header{
+  background:linear-gradient(90deg,var(--accent),#06b6d4);
+  color:white;
+  padding:1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.app-header nav a{
+  color:rgba(255,255,255,0.95);
+  margin-left:1rem;
+  text-decoration:none;
+}
+.main{max-width:900px;margin:2rem auto;padding:0 1rem;}
+.card{
+  background:var(--card);
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(16,24,40,0.06);
+  padding:1rem;
+  margin-bottom:1.25rem;
+}
+.profile-grid{display:flex;gap:1rem;align-items:center}
+.profile-photo{width:120px;height:120px;object-fit:cover;border-radius:8px}
+.skills-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.skills-list li{background:#eef2f7;padding:.4rem .6rem;border-radius:6px}
+.experience{border-left:3px solid var(--accent);padding-left:1rem;margin-bottom:.75rem}
+.footer{padding:1rem;text-align:center;color:var(--muted);font-size:.9rem}
